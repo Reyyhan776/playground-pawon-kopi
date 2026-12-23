@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pawon Kopi - nikmati kopi terbaik dari biji pilihan petani lokal Indonesia untuk momen terbaikmu."
+    />
+    <title>Pawon Kopi | Kopi Terbaik untuk Momen Terbaikmu</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,600;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="navbar-logo">Pawon<span>kopi.</span></a>
+
+      <div class="navbar-nav" id="navbar-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">Tentang Kami</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <button
+          type="button"
+          class="icon-btn"
+          id="search"
+          aria-label="Cari menu"
+          aria-controls="search-box"
+          aria-expanded="false"
+        >
+          <i data-feather="search"></i>
+        </button>
+        <button
+          type="button"
+          class="icon-btn"
+          id="shopping-cart"
+          aria-label="Buka keranjang"
+        >
+          <i data-feather="shopping-cart"></i>
+          <span class="cart-count hidden" id="cart-count">0</span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn"
+          id="hamburger-menu"
+          aria-label="Buka menu navigasi"
+          aria-controls="navbar-nav"
+          aria-expanded="false"
+        >
+          <i data-feather="menu"></i>
+        </button>
+      </div>
+
+      <form class="search-box" id="search-box" role="search">
+        <i data-feather="search"></i>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Cari menu kopi..."
+          aria-label="Cari menu kopi"
+        />
+      </form>
+    </nav>
+
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Kopi terbaik, untuk momen <span>terbaikmu</span></h1>
+        <p>
+          Setiap tegukan kopi menyimpan cerita. Kami menghadirkan kopi pilihan
+          dari biji terbaik, diseduh dengan cinta dan perhatian, agar setiap
+          cangkir memberi rasa nyaman yang tak tergantikan. Duduklah sejenak,
+          lepaskan penat, dan biarkan aromanya mengajakmu menikmati waktu.
+        </p>
+        <a href="#menu" class="cta">Seruput kopimu sekarang</a>
+      </main>
+    </section>
+
+    <section id="about" class="about">
+      <h2>Tentang Kami</h2>
+
+      <div class="row">
+        <div class="img-about">
+          <img src="image/kopi-about.jpg" alt="Suasana kedai Pawon Kopi" />
+        </div>
+        <div class="content">
+          <h3>Kenapa sih harus kopi kami?</h3>
+          <p>
+            Kami menghadirkan kopi terbaik yang dipilih langsung dari biji
+            pilihan petani lokal Indonesia. Setiap proses mulai dari panen,
+            sangrai, hingga penyajian dilakukan dengan teliti untuk menjaga cita
+            rasa dan aroma khas kopi nusantara.
+          </p>
+          <p>
+            Kopi kami bukan hanya minuman, tapi pengalaman: dari keaslian rasa,
+            kualitas biji terbaik, hingga komitmen kami terhadap keberlanjutan
+            dan kesejahteraan petani. Dengan setiap tegukan, kamu ikut mendukung
+            kopi lokal dan menikmati kualitas yang tak tertandingi.
+          </p>
+          <div class="about-points">
+            <span><i data-feather="check"></i>Biji pilihan petani lokal</span>
+            <span><i data-feather="check"></i>Disangrai dengan teliti</span>
+            <span><i data-feather="check"></i>Diseduh dengan sepenuh hati</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <h2>Menu Kami</h2>
+      <p class="menu-intro">
+        Nikmati beragam pilihan kopi racikan terbaik kami dari cita rasa klasik
+        hingga kreasi modern yang unik. Setiap cangkir dibuat dari biji kopi
+        pilihan yang disangrai dengan sempurna untuk menghadirkan aroma, rasa,
+        dan pengalaman ngopi yang tak terlupakan. Temukan kopi favoritmu dan
+        rasakan kehangatan dalam setiap tegukan.
+      </p>
+
+      <div class="row">
+        <article class="menu-isi">
+          <img src="image/kopi-menu.jpg" alt="Espresso" class="menu-image" />
+          <h3 class="menu-nama">Espresso</h3>
+          <p class="menu-deskripsi">Pekat dan intens dengan crema tebal.</p>
+          <p class="menu-harga">IDR 18k</p>
+          <button
+            type="button"
+            class="btn-tambah"
+            data-nama="Espresso"
+            data-harga="18000"
+          >
+            Tambah
+          </button>
+        </article>
+        <article class="menu-isi">
+          <img src="image/kopi-menu.jpg" alt="Americano" class="menu-image" />
+          <h3 class="menu-nama">Americano</h3>
+          <p class="menu-deskripsi">
+            Espresso dengan air panas, ringan dan bersih.
+          </p>
+          <p class="menu-harga">IDR 20k</p>
+          <button
+            type="button"
+            class="btn-tambah"
+            data-nama="Americano"
+            data-harga="20000"
+          >
+            Tambah
+          </button>
+        </article>
+        <article class="menu-isi">
+          <img src="image/kopi-menu.jpg" alt="Cappuccino" class="menu-image" />
+          <h3 class="menu-nama">Cappuccino</h3>
+          <p class="menu-deskripsi">
+            Perpaduan espresso, susu, dan busa lembut.
+          </p>
+          <p class="menu-harga">IDR 25k</p>
+          <button
+            type="button"
+            class="btn-tambah"
+            data-nama="Cappuccino"
+            data-harga="25000"
+          >
+            Tambah
+          </button>
+        </article>
+        <article class="menu-isi">
+          <img src="image/kopi-menu.jpg" alt="Caffe Latte" class="menu-image" />
+          <h3 class="menu-nama">Caffe Latte</h3>
+          <p class="menu-deskripsi">Susu creamy berpadu espresso yang halus.</p>
+          <p class="menu-harga">IDR 25k</p>
+          <button
+            type="button"
+            class="btn-tambah"
+            data-nama="Caffe Latte"
+            data-harga="25000"
+          >
+            Tambah
+          </button>
+        </article>
+        <article class="menu-isi">
+          <img src="image/kopi-menu.jpg" alt="Hazelnut" class="menu-image" />
+          <h3 class="menu-nama">Hazelnut</h3>
+          <p class="menu-deskripsi">
+            Aroma hazelnut panggang yang manis dan hangat.
+          </p>
+          <p class="menu-harga">IDR 28k</p>
+          <button
+            type="button"
+            class="btn-tambah"
+            data-nama="Hazelnut"
+            data-harga="28000"
+          >
+            Tambah
+          </button>
+        </article>
+        <article class="menu-isi">
+          <img
+            src="image/kopi-menu.jpg"
+            alt="Vanilla Latte"
+            class="menu-image"
+          />
+          <h3 class="menu-nama">Vanilla Latte</h3>
+          <p class="menu-deskripsi">
+            Manis lembut vanilla dalam balutan latte.
+          </p>
+          <p class="menu-harga">IDR 28k</p>
+          <button
+            type="button"
+            class="btn-tambah"
+            data-nama="Vanilla Latte"
+            data-harga="28000"
+          >
+            Tambah
+          </button>
+        </article>
+      </div>
+      <p class="menu-empty hidden" id="menu-empty">
+        Menu tidak ditemukan. Coba kata kunci lain, ya.
+      </p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Hubungi Kami</h2>
+      <p class="contact-intro">
+        Punya pertanyaan, ingin reservasi, atau sekadar ingin menyapa? Kami
+        senang mendengar ceritamu.
+      </p>
+
+      <div class="row">
+        <div class="contact-info">
+          <div class="info-item">
+            <span class="info-icon"><i data-feather="map-pin"></i></span>
+            <div>
+              <h4>Alamat</h4>
+              <p>Jl. Kopi Nusantara No. 12, Yogyakarta, Indonesia</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon"><i data-feather="phone"></i></span>
+            <div>
+              <h4>Telepon</h4>
+              <p>+62 812-3456-7890</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon"><i data-feather="mail"></i></span>
+            <div>
+              <h4>Email</h4>
+              <p>hello@pawonkopi.id</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon"><i data-feather="clock"></i></span>
+            <div>
+              <h4>Jam Buka</h4>
+              <p>Setiap hari, 08.00 - 22.00 WIB</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="nama">Nama</label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              placeholder="Nama kamu"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="email@contoh.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea
+              id="pesan"
+              name="pesan"
+              rows="4"
+              placeholder="Tulis pesanmu di sini..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><i data-feather="instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i data-feather="twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i data-feather="facebook"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="credit">
+        <p>
+          Created by <a href="#">raihansyaabid</a>. | &copy;
+          <span id="year">2025</span>
+        </p>
+      </div>
+    </footer>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      aria-label="Keranjang belanja"
+      aria-hidden="true"
+    >
+      <div class="cart-header">
+        <h3>Keranjang</h3>
+        <button
+          type="button"
+          class="cart-close"
+          id="cart-close"
+          aria-label="Tutup keranjang"
+        >
+          <i data-feather="x"></i>
+        </button>
+      </div>
+      <div class="cart-body">
+        <p class="cart-empty" id="cart-empty">Keranjangmu masih kosong.</p>
+        <ul class="cart-items" id="cart-items"></ul>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cart-total">IDR 0</strong>
+        </div>
+        <button type="button" class="cart-clear" id="cart-clear">
+          Kosongkan Keranjang
+        </button>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      feather.replace();
+    </script>
+    <script src="JS/script.js"></script>
+  </body>
+</html>
